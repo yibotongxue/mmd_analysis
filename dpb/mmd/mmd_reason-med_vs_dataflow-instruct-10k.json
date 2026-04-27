@@ -1,0 +1,182 @@
+{
+  "domain": "medical",
+  "ds1": {
+    "name": "reason-med",
+    "data_path": "/jizhicfs/linyibo/datasets/lingshu-medical-mllm/ReasonMed",
+    "data_size": 5000,
+    "actual_size": 5000,
+    "embedded_size": 5000,
+    "shuffle_seed": 42,
+    "load_type": "datasets",
+    "use_json": false
+  },
+  "ds2": {
+    "name": "dataflow-instruct-10k",
+    "data_path": "/jizhicfs/linyibo/LlamaFactory/data/dataflow-instruct-10k.jsonl",
+    "data_size": 5000,
+    "actual_size": 5000,
+    "embedded_size": 5000,
+    "shuffle_seed": 42,
+    "load_type": "datasets",
+    "use_json": true
+  },
+  "embedding_model": "Qwen/Qwen3-Embedding-8B",
+  "truncate_prompt_tokens": 40960,
+  "kernel_config": {
+    "type": "RBF",
+    "sigma": 1.0,
+    "bias": true
+  },
+  "results": [
+    {
+      "name": "MMD",
+      "value": 0.24582800855396653,
+      "meta": {
+        "estimator": "biased",
+        "n_src": 5000,
+        "n_tgt": 5000,
+        "embedding_dim": 4096,
+        "kernel_terms": {
+          "K_xx_mean": 0.5766686103569085,
+          "K_yy_mean": 0.5255526550239739,
+          "K_xy_mean": 0.5208949277956366
+        },
+        "kernel_params": {
+          "rbf_sigma": 1.0
+        },
+        "kernel_matrices": {
+          "K_xx": {
+            "name": "K(src,src)",
+            "shape": [
+              5000,
+              5000
+            ],
+            "dtype": "float64",
+            "size": 25000000,
+            "mean": 0.5766686103569085,
+            "std": 0.08936833486103975,
+            "min": 0.40260935511643847,
+            "max": 1.0,
+            "median": 0.5541347046634157,
+            "q25": 0.4980205783272121,
+            "q75": 0.6557866034308248,
+            "sum": 14416715.258922713,
+            "nonzero_count": 25000000,
+            "nan_count": 0,
+            "inf_count": 0,
+            "diagonal": {
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "K_yy": {
+            "name": "K(tgt,tgt)",
+            "shape": [
+              5000,
+              5000
+            ],
+            "dtype": "float64",
+            "size": 25000000,
+            "mean": 0.5255526550239739,
+            "std": 0.07155376553545004,
+            "min": 0.3871895518173384,
+            "max": 1.0,
+            "median": 0.5019145384569783,
+            "q25": 0.4728944163225136,
+            "q75": 0.5638969968960237,
+            "sum": 13138816.375599347,
+            "nonzero_count": 25000000,
+            "nan_count": 0,
+            "inf_count": 0,
+            "diagonal": {
+              "mean": 1.0,
+              "std": 0.0,
+              "min": 1.0,
+              "max": 1.0
+            }
+          },
+          "K_xy": {
+            "name": "K(src,tgt)",
+            "shape": [
+              5000,
+              5000
+            ],
+            "dtype": "float64",
+            "size": 25000000,
+            "mean": 0.5208949277956366,
+            "std": 0.06866715599421877,
+            "min": 0.38277838697458993,
+            "max": 0.8335428517680067,
+            "median": 0.4963139817888758,
+            "q25": 0.46615152428023066,
+            "q75": 0.5727202838357239,
+            "sum": 13022373.194890914,
+            "nonzero_count": 25000000,
+            "nan_count": 0,
+            "inf_count": 0,
+            "diagonal": {
+              "mean": 0.5203986831811582,
+              "std": 0.0679514839383965,
+              "min": 0.3961895359051346,
+              "max": 0.7525673412339788
+            }
+          }
+        },
+        "embeddings": {
+          "src": {
+            "name": "src_embeddings",
+            "num_samples": 5000,
+            "embedding_dim": 4096,
+            "l2_norm": {
+              "mean": 1.0000000093574148,
+              "std": 3.347706381420266e-08,
+              "min": 0.9999998979063774,
+              "max": 1.0000001273557733,
+              "median": 1.000000009223587
+            },
+            "per_dim": {
+              "mean_of_means": 8.906668518344315e-05,
+              "std_of_means": 0.010337546270714221,
+              "mean_of_stds": 0.011469523398697279,
+              "std_of_stds": 0.0023912061396331205
+            },
+            "global": {
+              "mean": 8.906668518344316e-05,
+              "std": 0.01562474629216875,
+              "min": -0.24565298855304718,
+              "max": 0.1669943630695343
+            }
+          },
+          "tgt": {
+            "name": "tgt_embeddings",
+            "num_samples": 5000,
+            "embedding_dim": 4096,
+            "l2_norm": {
+              "mean": 1.0000000099300075,
+              "std": 3.6293579334697666e-08,
+              "min": 0.9999998925139202,
+              "max": 1.0000001291649248,
+              "median": 1.0000000099693618
+            },
+            "per_dim": {
+              "mean_of_means": 7.580296184667973e-05,
+              "std_of_means": 0.009219178740989493,
+              "mean_of_stds": 0.012288932566751593,
+              "std_of_stds": 0.0028502216529827395
+            },
+            "global": {
+              "mean": 7.580296184667985e-05,
+              "std": 0.015624816279227462,
+              "min": -0.2075616866350174,
+              "max": 0.19079217314720154
+            }
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 141.06392332538962,
+  "timestamp": "2026-04-18T11:32:00.004778"
+}

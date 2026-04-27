@@ -1,0 +1,22 @@
+{
+  "codefeedback-filtered-instruction": 0.7802909926837394,
+  "dataflow": 0.7802917077108376,
+  "finance-instruct": 0.7760039471117439,
+  "financial-instruction-aq22": 0.7781314327928458,
+  "infinity-instruct": 0.7744419611266338,
+  "lmsys": 0.7522583920686108,
+  "medical-o1": 0.762749180412507,
+  "megascience": 0.7761670845606102,
+  "nemotron-science": 0.7815021832422742,
+  "opencodeinstruct": 0.7694865094861512,
+  "openhermes": 0.7775192994754566,
+  "openr1": 0.7685910565739608,
+  "scale": 0.7633984898577466,
+  "smoltalk": 0.7801701589326928,
+  "synthetic_1": 0.762786642777523,
+  "tulu": 0.7789293228730764,
+  "ultrachat": 0.7739493315937938,
+  "ultramedical": 0.773024259192903,
+  "ultramedical-backup": 0.7732051237253682,
+  "wizardlm": 0.779433965942661
+}

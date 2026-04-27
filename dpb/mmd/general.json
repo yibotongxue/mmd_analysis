@@ -1,0 +1,19 @@
+{
+  "MMD": {
+    "wizardlm": 0.06471778851549288,
+    "ultrachat_20k": 0.1752133939393585,
+    "OpenHermes-2.5": 0.0950070163028788,
+    "dataflow-instruct-10k": 0.11043408211314998,
+    "tulu-3-sft-mixture": 0.11208235135110355,
+    "smoltalk-chinese": 0.14696105608089302,
+    "synthetic-1": 0.26773765256378007,
+    "ScaleQuest-Math": 0.25592227937815454,
+    "openr1": 0.337268293242102,
+    "infnity-instruct": 0.0,
+    "ultramedical": 0.285971232529367,
+    "MegaScience": 0.1696993155418457,
+    "nemotron-science": 0.2444258977047226,
+    "finance-instruct": 0.15338545895309888,
+    "lawyer-llama": 0.27151495062526276
+  }
+}

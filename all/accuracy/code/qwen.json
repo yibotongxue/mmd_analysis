@@ -1,0 +1,81 @@
+{
+  "wizardlm": 0.7527342237708092,
+  "tulu": 0.6969125048393341,
+  "codefeedback-filtered-instruction": 0.6919925151632469,
+  "ultrachat": 0.6154665118079752,
+  "opencodeinstruct": 0.7399341850561363,
+  "infinity-instruct": 0.7432733255903988,
+  "ling-coder-sft": 0.7270534907730031,
+  "openhermes": 0.6888872757775197,
+  "smoltalk": 0.7231416957026713,
+  "dataflow": 0.7248677248677249,
+  "lmsys": 0.4750612982320299,
+  "details": {
+    "wizardlm": {
+      "mbpp-base": 0.7962962962962963,
+      "mbpp-plus": 0.671957671957672,
+      "humaneval-base": 0.7987804878048781,
+      "humaneval-plus": 0.7439024390243902
+    },
+    "tulu": {
+      "mbpp-base": 0.746031746031746,
+      "mbpp-plus": 0.626984126984127,
+      "humaneval-base": 0.7439024390243902,
+      "humaneval-plus": 0.6707317073170732
+    },
+    "codefeedback-filtered-instruction": {
+      "mbpp-base": 0.7619047619047619,
+      "mbpp-plus": 0.6402116402116402,
+      "humaneval-base": 0.7317073170731707,
+      "humaneval-plus": 0.6341463414634146
+    },
+    "ultrachat": {
+      "mbpp-base": 0.6507936507936508,
+      "mbpp-plus": 0.5793650793650794,
+      "humaneval-base": 0.6524390243902439,
+      "humaneval-plus": 0.5792682926829268
+    },
+    "opencodeinstruct": {
+      "mbpp-base": 0.7962962962962963,
+      "mbpp-plus": 0.6878306878306878,
+      "humaneval-base": 0.774390243902439,
+      "humaneval-plus": 0.7012195121951219
+    },
+    "infinity-instruct": {
+      "mbpp-base": 0.7777777777777778,
+      "mbpp-plus": 0.6587301587301587,
+      "humaneval-base": 0.7987804878048781,
+      "humaneval-plus": 0.7378048780487805
+    },
+    "ling-coder-sft": {
+      "mbpp-base": 0.753968253968254,
+      "mbpp-plus": 0.6481481481481481,
+      "humaneval-base": 0.7865853658536586,
+      "humaneval-plus": 0.7195121951219512
+    },
+    "openhermes": {
+      "mbpp-base": 0.7433862433862434,
+      "mbpp-plus": 0.6402116402116402,
+      "humaneval-base": 0.725609756097561,
+      "humaneval-plus": 0.6463414634146342
+    },
+    "smoltalk": {
+      "mbpp-base": 0.7566137566137566,
+      "mbpp-plus": 0.6481481481481481,
+      "humaneval-base": 0.7865853658536586,
+      "humaneval-plus": 0.7012195121951219
+    },
+    "dataflow": {
+      "mbpp-base": 0.746031746031746,
+      "mbpp-plus": 0.6534391534391535,
+      "humaneval-base": 0.774390243902439,
+      "humaneval-plus": 0.725609756097561
+    },
+    "lmsys": {
+      "mbpp-base": 0.5608465608465608,
+      "mbpp-plus": 0.47354497354497355,
+      "humaneval-base": 0.4634146341463415,
+      "humaneval-plus": 0.4024390243902439
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "MMD": {
+    "finance-instruct": 0.3140667159482018,
+    "infnity-instruct": 0.34173586911607334,
+    "wizardlm": 0.3522552182533425,
+    "ultrachat_20k": 0.34229675729670406,
+    "OpenHermes-2.5": 0.3102269692626373,
+    "dataflow-instruct-10k": 0.3393638070317467,
+    "tulu-3-sft-mixture": 0.29064988974161854,
+    "smoltalk-chinese": 0.38251908500388027
+  }
+}

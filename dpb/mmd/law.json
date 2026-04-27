@@ -1,0 +1,12 @@
+{
+  "MMD": {
+    "lawyer-llama": 0.12934127044535806,
+    "infnity-instruct": 0.2694684380482528,
+    "wizardlm": 0.2751883836958499,
+    "ultrachat_20k": 0.3257809353824215,
+    "OpenHermes-2.5": 0.2910496425359468,
+    "dataflow-instruct-10k": 0.2806121868822876,
+    "tulu-3-sft-mixture": 0.30087052353339444,
+    "smoltalk-chinese": 0.23930918863086625
+  }
+}

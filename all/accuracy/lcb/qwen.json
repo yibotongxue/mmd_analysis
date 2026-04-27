@@ -1,0 +1,13 @@
+{
+    "wizardlm": 0.2161137440758294,
+    "tulu": 0.23696682464454977,
+    "codefeedback-filtered-instruction": 0.23222748815165878,
+    "ultrachat": 0.13459715639810427,
+    "opencodeinstruct": 0.18578199052132702,
+    "infinity-instruct": 0.2616113744075829,
+    "ling-coder-sft": 0.2663507109004739,
+    "openhermes": 0.1981042654028436,
+    "smoltalk": 0.24075829383886255,
+    "dataflow": 0.26066350710900477,
+    "lmsys": 0.0985781990521327
+}

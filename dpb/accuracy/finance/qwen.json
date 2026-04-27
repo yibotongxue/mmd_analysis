@@ -1,0 +1,15 @@
+{
+  "dataflow": 0.6099195710455764,
+  "lmsys": 0.4597855227882037,
+  "tulu": 0.6193029490616622,
+  "ultrachat": 0.5911528150134048,
+  "wizardlm": 0.6273458445040214,
+  "ultramedical": 0.0,
+  "openhermes": 0.599195710455764,
+  "infinity-instruct": 0.628686327077748,
+  "smoltalk": 0.6072386058981233,
+  "fin-o1": 0.561662198391421,
+  "finance-instruct": 0.579088471849866,
+  "disc-law-sft": 0.0,
+  "lawyer-llama": 0.0
+}

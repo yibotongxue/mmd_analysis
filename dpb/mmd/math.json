@@ -1,0 +1,14 @@
+{
+  "MMD": {
+    "synthetic-1": 0.1465599913810487,
+    "ScaleQuest-Math": 0.21246535032438982,
+    "openr1": 0.09020033412588385,
+    "infnity-instruct": 0.3209406112260303,
+    "wizardlm": 0.33371894143255343,
+    "ultrachat_20k": 0.354117862149202,
+    "OpenHermes-2.5": 0.2806072828248417,
+    "dataflow-instruct-10k": 0.28915300614956735,
+    "tulu-3-sft-mixture": 0.2404660367689315,
+    "smoltalk-chinese": 0.3673370177749109
+  }
+}

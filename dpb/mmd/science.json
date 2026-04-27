@@ -1,0 +1,13 @@
+{
+  "MMD": {
+    "MegaScience": 0.1698246662347886,
+    "nemotron-science": 0.2299802137015203,
+    "infnity-instruct": 0.26650625136656386,
+    "wizardlm": 0.28332479241445063,
+    "ultrachat_20k": 0.30902652357992644,
+    "OpenHermes-2.5": 0.23930118329575956,
+    "dataflow-instruct-10k": 0.2520682677957072,
+    "tulu-3-sft-mixture": 0.20734247722108473,
+    "smoltalk-chinese": 0.31825547133859616
+  }
+}

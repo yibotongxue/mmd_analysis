@@ -1,0 +1,12 @@
+{
+  "MMD": {
+    "ultramedical": 0.1444315398782795,
+    "infnity-instruct": 0.22711033199496164,
+    "wizardlm": 0.2447699726871252,
+    "ultrachat_20k": 0.28008859676983555,
+    "OpenHermes-2.5": 0.21807189280652717,
+    "dataflow-instruct-10k": 0.24582800855396653,
+    "tulu-3-sft-mixture": 0.22719027020161683,
+    "smoltalk-chinese": 0.28517857973310673
+  }
+}
